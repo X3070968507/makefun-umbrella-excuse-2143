@@ -8,10 +8,13 @@ a sideways gust, a bus stop, and an interview two minutes away.
 
 import os
 
+# Sharpened from a plain "nobody warned me" defence into a resignation:
+# the umbrella reframes quitting as a labour dispute, which sounds
+# almost reasonable until you notice it chose the worst possible moment.
 SENTENCE = (
-    "In my defence, I survived a hundred drizzles for you, but nobody "
-    "warned me the real storm would come sideways at the bus stop two "
-    "minutes before your job interview."
+    "I didn't break, I resigned — after a hundred drizzles, that "
+    "sideways gust at the bus stop, two minutes before your interview, "
+    "was clearly management asking for overtime."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
